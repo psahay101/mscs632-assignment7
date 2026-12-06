@@ -1,0 +1,18 @@
+Input:     data/sample.txt
+Count:     10
+Sum:       154
+Min:       4
+Max:       42
+Range:     38
+Mean:      15.40
+Median:    15.00
+Mode:      8, 15 (each appears 3 times)
+Std dev:   10.30 (population)
+
+   Value  Count
+       4      1  ##########
+       8      3  ##############################
+      15      3  ##############################
+      16      1  ##########
+      23      1  ##########
+      42      1  ##########

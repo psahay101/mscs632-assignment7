@@ -1,0 +1,3 @@
+# A small example: two values tie for the most frequent.
+4 8 15 16 23 42
+8 15 8 15

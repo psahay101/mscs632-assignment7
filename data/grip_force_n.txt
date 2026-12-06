@@ -1,0 +1,7 @@
+# Peak grip force (newtons) for 40 grasps: 20 of a soft object, 20 of a rigid one.
+# Synthetic sample data from generate_samples.py (seed 632), comma-separated.
+12, 35, 38, 13, 13, 13, 36, 15
+13, 12, 12, 11, 12, 35, 14, 12
+35, 42, 36, 37, 31, 13, 39, 13
+39, 38, 38, 36, 13, 35, 33, 13
+12, 13, 33, 28, 34, 12, 12, 35

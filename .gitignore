@@ -1,0 +1,7 @@
+c/stats
+c/stats-asan
+ocaml/stats
+ocaml/*.cm*
+ocaml/*.o
+__pycache__/
+*.done
